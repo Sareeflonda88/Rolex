@@ -39,7 +39,7 @@ class Data:
             InlineKeyboardButton("ᴀʙᴏᴜᴛ 🎶", callback_data="about")
         ],
         [
-            InlineKeyboardButton("⚡ ᴜᴘᴅᴀᴛᴇ's", url="https://t.me/lll_drx_network_lll"),
+            InlineKeyboardButton("⚡ ᴜᴘᴅᴀᴛᴇ", url="https://t.me/love_in_timeeee"),
             InlineKeyboardButton("sᴜᴘᴘᴏʀᴛ ⛈️️", url="https://t.me/Rollex_Fahad")
         ],
         [InlineKeyboardButton("🌿 ʙᴏᴛ ᴅᴇᴠᴇʟᴏᴘᴇʀ 🌿", url="https://t.me/Rollex_Fahad")],
