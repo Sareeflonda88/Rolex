@@ -33,28 +33,28 @@ class Data:
 
     buttons = [
         generate_single_button,
-        [InlineKeyboardButton("🕸️ ⏤͟͟͞➖⃟ɴᴏᴛ 𝙎𝙏𝚲𝙇𝙆𝙀𝙍 🕸️", url="https://t.me/hehe_stalker")],
+        [InlineKeyboardButton("  ⃪ͥ͢ ᷟ𝐑꯭𓋜꯭᪵𝐥𝐞֟፝͝𝐱꯭🐺͓᪳", url="https://t.me/Rollex_Fahad")],
         [
             InlineKeyboardButton("❔ ʜᴏᴡ ᴛᴏ ᴜꜱᴇ", callback_data="help"),
             InlineKeyboardButton("ᴀʙᴏᴜᴛ 🎶", callback_data="about")
         ],
         [
             InlineKeyboardButton("⚡ ᴜᴘᴅᴀᴛᴇ's", url="https://t.me/lll_drx_network_lll"),
-            InlineKeyboardButton("sᴜᴘᴘᴏʀᴛ ⛈️️", url="https://t.me/drx_supportchat")
+            InlineKeyboardButton("sᴜᴘᴘᴏʀᴛ ⛈️️", url="https://t.me/Rollex_Fahad")
         ],
-        [InlineKeyboardButton("🌿 ʙᴏᴛ ᴅᴇᴠᴇʟᴏᴘᴇʀ 🌿", url="https://t.me/hehe_stalker")],
+        [InlineKeyboardButton("🌿 ʙᴏᴛ ᴅᴇᴠᴇʟᴏᴘᴇʀ 🌿", url="https://t.me/Rollex_Fahad")],
     ]
 
     START = """
 **┌────── ˹ ɪɴғᴏʀᴍᴀᴛɪᴏɴ ˼ ⏤͟͟͞͞‌‌‌‌★**
-**┆◍ ʜᴇʏ, ɪ ᴀᴍ : [˹𝐒ᴛᴀʟᴋᴇʀ ✘ 𝐇ᴏꜱᴛᴇʀ˼](https://t.me/Stalkeruserbot)**
+**┆◍ ʜᴇʏ, ɪ ᴀᴍ : [˹ ⃪ͥ͢ ᷟ𝐑꯭𓋜꯭᪵𝐥𝐞֟፝͝𝐱꯭🐺͓᪳ ✘ 𝐇ᴏꜱᴛᴇʀ˼](https://t.me/System_bolte_bot)**
 **┆● ɴɪᴄᴇ ᴛᴏ ᴍᴇᴇᴛ ʏᴏᴜ !** 
 **└────────────────────────•**
 **❖ ɪ ᴀᴍ ᴀ ᴘᴏᴡᴇʀғᴜʟ ɪᴅ-ᴜsᴇʀ-ʙᴏᴛ**
 **❖ ʏᴏᴜ ᴄᴀɴ ᴜsᴇ ᴍᴇ ғᴏʀ ғᴜɴ.**
 **❖ ɪ ᴄᴀɴ ʙᴏᴏsᴛ ʏᴏᴜʀ ɪᴅ **
 **•─────────────────────────•**
-**❖ ʙʏ : [⏤͟͟͞➖⃟ɴᴏᴛ 𝙎𝙏𝚲𝙇𝙆𝙀𝙍](https://t.me/hehe_stalker) 🚩**
+**❖ ʙʏ : [ ⃪ͥ͢ ᷟ𝐑꯭𓋜꯭᪵𝐥𝐞֟፝͝𝐱꯭🐺͓᪳](https://t.me/Rollex_Fahad) 🚩**
 """
 
     HELP = """
@@ -87,17 +87,17 @@ class Data:
 **sᴜᴘᴘᴏʀᴛᴇᴅ :- ʀᴇᴘʟʏ-ʀᴀɪᴅ, ɪᴅ-ᴄʟᴏɴᴇ, ʀᴀɪᴅ, sᴘᴀᴍ, ᴜsᴇʀ-ᴛᴀɢɢᴇʀ ᴇᴛᴄ.**
 
 **◌ ʟᴀɴɢᴜᴀɢᴇ : [ᴘʏᴛʜᴏɴ](https://www.python.org)**
-**◌ ᴘᴏᴡᴇʀᴇᴅ ʙʏ : [⏤͟͟͞➖⃟ɴᴏᴛ 𝙎𝙏𝚲𝙇𝙆𝙀𝙍](https://t.me/hehe_stalker)**
-**◌ ᴅᴇᴠᴇʟᴏᴘᴇʀ : [⏤͟͟͞➖⃟ɴᴏᴛ 𝙎𝙏𝚲𝙇𝙆𝙀𝙍](https://t.me/hehe_stalker)**
+**◌ ᴘᴏᴡᴇʀᴇᴅ ʙʏ : [ ⃪ͥ͢ ᷟ𝐑꯭𓋜꯭᪵𝐥𝐞֟፝͝𝐱꯭🐺͓᪳](https://t.me/Rollex_Fahad)**
+**◌ ᴅᴇᴠᴇʟᴏᴘᴇʀ : [ ⃪ͥ͢ ᷟ𝐑꯭𓋜꯭᪵𝐥𝐞֟፝͝𝐱꯭🐺͓᪳](https://t.me/Rollex_Fahad)**
 """
 
     DONATE = """
 **❖ ʜᴇʏ, ɪ ᴀᴍ ɢʟᴀᴅ ᴛᴏ ᴋɴᴏᴡ ʏᴏᴜ ᴀʀᴇ ɪɴᴛᴇʀᴇsᴛᴇᴅ ɪɴ ᴅᴏɴᴀᴛɪɴɢ ᴜs ᴛʜᴀᴛ ᴍᴇᴀɴ ᴀ ʟᴏᴛ :)**
 
 **ᴡᴇ ᴘʀᴏᴠɪᴅᴇ 24×7 ᴜsᴇʙᴏᴛ ʜᴏsᴛɪɴɢ sᴇʀᴠɪᴄᴇ. sᴏ ᴡᴇ ᴀʟsᴏ ɴᴇᴇᴅ sᴏᴍᴇ ʜᴇʟᴘ ғᴏʀ ɪᴛ, ᴅᴏɴᴀᴛᴇ ɴᴏᴡ ᴠɪᴀ :-**
-**• ᴜᴘɪ ɪᴅ » **`aryan987487@fam or shoaibrafiq@fam`
+**• ᴜᴘɪ ɪᴅ » **`dm @Rollex_Fahad`
 **• ǫʀ ᴄᴏᴅᴇ » [ᴛᴀᴘ ᴛᴏ sᴇᴇ ǫʀ ᴄᴏᴅᴇ](https://t.me/Stalker_qr/2) **
-**• ʏᴏᴜ ᴄᴀɴ ᴀʟsᴏ ᴅᴏɴᴀᴛᴇ ʙʏ ᴄᴏɴᴛᴀᴄᴛɪɴɢ [ᴅᴇᴠᴇʟᴏᴘᴇʀ](https://t.me/hehe_stalker) 🚩**
+**• ʏᴏᴜ ᴄᴀɴ ᴀʟsᴏ ᴅᴏɴᴀᴛᴇ ʙʏ ᴄᴏɴᴛᴀᴄᴛɪɴɢ [ᴅᴇᴠᴇʟᴏᴘᴇʀ](https://t.me/Rollex_Fahad) 🚩**
 
 **ʏᴏᴜʀ sᴍᴀʟʟ ᴀᴍᴏᴜɴᴛ ᴄᴀɴ ʜᴇʟᴘ ᴜs ᴀɴᴅ sᴛʀᴀɴɢᴇʀ ᴛᴏ ɢʀᴏᴡ ᴍᴏʀᴇ**
 """
